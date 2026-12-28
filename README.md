@@ -4,13 +4,6 @@ A comprehensive, object-oriented Learning Management System (LMS) console simula
 
 ---
 
-## 🌟 About the Developer
-
-*   **Age/Class:** 16 Years Old (Class 10th) 🎯
-*   **Future Goal:** B.Tech in Artificial Intelligence and Machine Learning (AI-ML) -> **Aspiring ML Engineer at Google / Microsoft** 🤖⚡
-*   **Milestone:** Successfully completed the **100 Days of Code** challenge!
-*   **Current Focus:** Refining problem-solving workflows via Data Structures & Algorithms (DSA) and data manipulation frameworks like **NumPy** and **Pandas**.
-
 ---
 
 ## ✨ Key Features
